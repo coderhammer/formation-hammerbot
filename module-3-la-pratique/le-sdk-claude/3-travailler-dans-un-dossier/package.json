@@ -1,0 +1,19 @@
+{
+  "name": "sdk-travailler-dans-un-dossier",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Formation Hammerbot, module 3, chapitre « Le SDK Claude »",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18.14"
+  },
+  "scripts": {
+    "start": "node preparer.mjs && node dossier.mjs && cd caisse && node --test",
+    "preparer": "node preparer.mjs",
+    "test": "cd caisse && node --test"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "0.3.353"
+  }
+}

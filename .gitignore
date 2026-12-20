@@ -1,0 +1,8 @@
+node_modules/
+# l'exemple 3 travaille sur une copie de caisse-modele/
+module-3-la-pratique/le-sdk-claude/3-travailler-dans-un-dossier/caisse/
+# jamais de connexion Claude dans le dépôt
+.claude/
+.claude.json
+.credentials.json
+.env
