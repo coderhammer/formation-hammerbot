@@ -1,5 +1,9 @@
 import { query } from "@anthropic-ai/claude-agent-sdk";
+import { cpSync, existsSync } from "node:fs";
 import { resolve } from "node:path";
+
+// Au premier lancement, copie le projet d'exemple. Si caisse/ existe déjà, on n'y touche pas.
+if (!existsSync("caisse")) cpSync("caisse-modele", "caisse", { recursive: true });
 
 const messages = query({
   prompt: "Les tests de ce projet échouent. Trouve le bug dans prix.mjs, corrige-le, puis relance les tests avec `node --test`.",

@@ -9,9 +9,11 @@ npm start
 
 `npm start` fait trois choses :
 
-1. `preparer.mjs` copie `caisse-modele/` vers `caisse/` : Claude ne touche qu'à la copie, tu peux relancer autant que tu veux.
+1. `preparer.mjs` copie `caisse-modele/` vers `caisse/` : Claude ne touche qu'à la copie, tu peux relancer autant que tu veux. Si `caisse/` existe déjà, il est remis à zéro.
 2. `dossier.mjs` lance Claude dans `caisse/`.
 3. `node --test` relance les tests : tu dois voir `pass 2` et `fail 0`.
+
+Tu peux aussi lancer `node dossier.mjs` seul, après `npm ci`. Il crée `caisse/` s'il n'existe pas. S'il existe, il le garde tel quel, avec tes modifications. Pour repartir du bug d'origine : `npm run preparer`.
 
 Les options qui comptent :
 
